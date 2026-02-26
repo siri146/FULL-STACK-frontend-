@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional custom styles */
+body {
+  @apply font-sans bg-gray-50 text-gray-900;
+}
+
+/* Example link styling */
+a {
+  @apply font-medium text-blue-600 hover:text-blue-800;
+}
+
+/* Example heading styling */
+h1 {
+  @apply text-3xl font-bold mb-4;
+}
+
+/* Example button styling */
+button {
+  @apply rounded-lg px-4 py-2 bg-blue-600 text-white font-medium hover:bg-blue-700 transition;
+}
